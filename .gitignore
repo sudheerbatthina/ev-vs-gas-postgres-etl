@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+__MACOSX/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Data (keep if you want in repo; comment out if needed)
+# *.csv
